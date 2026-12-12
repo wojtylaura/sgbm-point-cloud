@@ -13,7 +13,7 @@ Program generuje chmurę punktów z pary zdjęć stereo. Mapa dysparycji liczona
 ## Wymagania
 
 - kompilator z obsługą C++17
-- CMake 3.10 lub nowszy
+- CMake 3.16 lub nowszy
 - OpenCV 4.x
 
 Instalacja OpenCV:
@@ -96,15 +96,16 @@ Współrzędne punktów: `Z = baseline * f / (d + doffs)`, `X = (x - cx) * Z / f
 Wynik dla tych danych:
 
 ```
-Obrazy: 640 x 480 px
-SGBM: numDisparities = 80, blockSize = 5
-Zapisano mape dysparycji: output/disparity.png
-Zapisano chmure punktow (256451 punktow): output/point_cloud.ply
-Ewaluacja (wzgledem disp0.pfm):
-  Pokrycie: 83.4801 %
+images: 640 x 480 px
+sgbm: numDisparities = 80, blockSize = 5
+saved disparity map: output/disparity.png
+saved point cloud (256451 points): output/point_cloud.ply
+evaluation against disp0.pfm:
+  coverage: 83.4801 %
   MAE: 0.154478 px
   RMSE: 2.25749 px
-  Bledne piksele (> 2 px): 0.512379 %
+  bad pixels (> 2 px): 0.512379 %
+saved report: output/evaluation.txt
 ```
 
 Program można też uruchomić na scenach ze zbioru [Middlebury 2014](https://vision.middlebury.edu/stereo/data/scenes2014/), podając ścieżkę do folderu sceny.

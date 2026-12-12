@@ -12,8 +12,8 @@ Program generuje chmurę punktów z pary zdjęć stereo. Mapa dysparycji liczona
 
 ## Wymagania
 
-- kompilator z obsługą C++17
-- CMake 3.16 lub nowszy
+- kompilator z obsługą C++23 (np. GCC 11+, Visual Studio 2022)
+- CMake 3.20 lub nowszy
 - OpenCV 4.x
 
 Instalacja OpenCV:
